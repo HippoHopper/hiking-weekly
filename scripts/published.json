@@ -426,6 +426,36 @@
           "guide_id": "jinan-longdong-fohuishan"
         }
       ]
+    },
+    {
+      "weekend": "2026-12-19",
+      "published_at": "2026-12-08T01:39:22.426Z",
+      "destinations": [
+        {
+          "slug": "zhangjiakou-greatwall",
+          "group_id": "zhangjiakou-greatwall--auto-2",
+          "tracks": [
+            "https://www.2bulu.com/track/t-HJJeuW0R2bXp%252FR2KBg5Tzw%253D%253D.htm",
+            "https://www.2bulu.com/track/t-w2x%252BoTHlG47p%252FR2KBg5Tzw%253D%253D.htm"
+          ]
+        },
+        {
+          "slug": "shijiazhuang-taihang",
+          "group_id": "shijiazhuang-taihang--auto-1",
+          "tracks": [
+            "https://www.2bulu.com/track/t-vY%252FfGcaH3sLp%252FR2KBg5Tzw%253D%253D.htm",
+            "https://www.2bulu.com/track/t-C8t9uRhNHfXp%252FR2KBg5Tzw%253D%253D.htm"
+          ]
+        },
+        {
+          "slug": "tangshan-coast",
+          "group_id": "tangshan-coast--auto-1",
+          "tracks": [
+            "https://www.2bulu.com/track/t-3bch%252Bs5ASSHp%252FR2KBg5Tzw%253D%253D.htm",
+            "https://www.2bulu.com/track/t-AJz%252F1JNkp2Xp%252FR2KBg5Tzw%253D%253D.htm"
+          ]
+        }
+      ]
     }
   ]
 }
