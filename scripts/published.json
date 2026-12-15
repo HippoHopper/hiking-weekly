@@ -456,6 +456,36 @@
           ]
         }
       ]
+    },
+    {
+      "weekend": "2026-12-26",
+      "published_at": "2026-12-15T09:50:35.874Z",
+      "destinations": [
+        {
+          "slug": "shijiazhuang-taihang",
+          "group_id": "shijiazhuang-taihang--auto-1",
+          "tracks": [
+            "https://www.2bulu.com/track/t-vY%252FfGcaH3sLp%252FR2KBg5Tzw%253D%253D.htm",
+            "https://www.2bulu.com/track/t-C8t9uRhNHfXp%252FR2KBg5Tzw%253D%253D.htm"
+          ]
+        },
+        {
+          "slug": "tangshan-coast",
+          "group_id": "tangshan-coast--auto-1",
+          "tracks": [
+            "https://www.2bulu.com/track/t-3bch%252Bs5ASSHp%252FR2KBg5Tzw%253D%253D.htm",
+            "https://www.2bulu.com/track/t-AJz%252F1JNkp2Xp%252FR2KBg5Tzw%253D%253D.htm"
+          ]
+        },
+        {
+          "slug": "jinan-spring-hills",
+          "group_id": "jinan-spring-hills--auto-1",
+          "tracks": [
+            "https://www.2bulu.com/track/t-bW2sKmlqsFfp%252FR2KBg5Tzw%253D%253D.htm",
+            "https://www.2bulu.com/track/t-4nco4DopfpDp%252FR2KBg5Tzw%253D%253D.htm"
+          ]
+        }
+      ]
     }
   ]
 }
