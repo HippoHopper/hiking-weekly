@@ -1,8 +1,9 @@
 import { useState } from "react";
-import { Calendar, MapPin, RefreshCw } from "lucide-react";
+import { Calendar, Compass, LibraryBig, MapPin, RefreshCw } from "lucide-react";
 import routes from "./data/routes.json";
 import OverviewCards from "./components/OverviewCards.jsx";
 import ItineraryFlow from "./components/ItineraryFlow.jsx";
+import RouteLibrary from "./components/RouteLibrary.jsx";
 import SubmitRoute from "./components/SubmitRoute.jsx";
 
 function formatNow() {
@@ -17,6 +18,7 @@ function formatNow() {
 
 export default function App() {
   const [index, setIndex] = useState(0);
+  const [view, setView] = useState("weekly");
   const [now] = useState(() => formatNow());
 
   const route = routes[index];
@@ -41,36 +43,65 @@ export default function App() {
             </p>
             <p className="mt-1 flex items-center justify-end gap-1.5">
               <MapPin className="h-3.5 w-3.5" aria-hidden />
-              出发地 {route.departure.city}
+              {view === "weekly" ? `出发地 ${route.departure.city}` : "真实轨迹库存"}
             </p>
           </div>
         </header>
 
         <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
-          <p className="text-sm text-moss-600">本周精选 · Top {index + 1}</p>
-          <div className="flex items-center gap-2.5">
-            <SubmitRoute />
+          <div className="flex rounded-full border border-moss-700/15 bg-white/70 p-1 shadow-sm backdrop-blur">
             <button
               type="button"
-              onClick={nextRoute}
-              className="inline-flex items-center gap-2 rounded-full border border-moss-700/20 bg-white/70 px-4 py-2 text-sm text-moss-800 shadow-sm backdrop-blur transition hover:border-moss-700/40 hover:bg-white"
+              onClick={() => setView("weekly")}
+              className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm transition ${
+                view === "weekly" ? "bg-moss-700 text-sand-50" : "text-moss-700 hover:bg-moss-100"
+              }`}
             >
-              <RefreshCw className="h-4 w-4" aria-hidden />
-              切换下一条路线 ({index + 1}/{total})
+              <Compass className="h-3.5 w-3.5" aria-hidden />
+              本周精选
             </button>
+            <button
+              type="button"
+              onClick={() => setView("library")}
+              className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm transition ${
+                view === "library" ? "bg-moss-700 text-sand-50" : "text-moss-700 hover:bg-moss-100"
+              }`}
+            >
+              <LibraryBig className="h-3.5 w-3.5" aria-hidden />
+              路线库
+            </button>
+          </div>
+          <div className="flex items-center gap-2.5">
+            {view === "weekly" ? (
+              <>
+                <SubmitRoute />
+                <button
+                  type="button"
+                  onClick={nextRoute}
+                  className="inline-flex items-center gap-2 rounded-full border border-moss-700/20 bg-white/70 px-4 py-2 text-sm text-moss-800 shadow-sm backdrop-blur transition hover:border-moss-700/40 hover:bg-white"
+                >
+                  <RefreshCw className="h-4 w-4" aria-hidden />
+                  切换下一条路线 ({index + 1}/{total})
+                </button>
+              </>
+            ) : null}
           </div>
         </div>
 
-        <main className="mt-6 flex-1">
-          <article className="rounded-3xl border border-white/80 bg-white/80 p-6 shadow-card backdrop-blur-sm sm:p-8">
-            <p className="text-xs uppercase tracking-[0.18em] text-sea-600">{route.tags.join("  ·  ")}</p>
-            <h2 className="mt-3 font-display text-2xl font-semibold text-moss-900 sm:text-3xl">{route.title}</h2>
-            <p className="mt-3 max-w-prose leading-relaxed text-moss-700">{route.summary}</p>
+        {view === "library" ? (
+          <RouteLibrary />
+        ) : (
+          <main className="mt-6 flex-1">
+            <article className="rounded-3xl border border-white/80 bg-white/80 p-6 shadow-card backdrop-blur-sm sm:p-8">
+              <p className="text-xs uppercase tracking-[0.18em] text-sea-600">{route.tags.join("  ·  ")}</p>
+              <h2 className="mt-3 font-display text-2xl font-semibold text-moss-900 sm:text-3xl">{route.title}</h2>
+              <p className="mt-3 max-w-prose leading-relaxed text-moss-700">{route.summary}</p>
 
-            <OverviewCards route={route} />
-            <ItineraryFlow route={route} />
-          </article>
-        </main>
+              <OverviewCards route={route} />
+              <ItineraryFlow route={route} />
+            </article>
+          </main>
+        )}
       </div>
     </div>
   );

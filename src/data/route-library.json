@@ -1,0 +1,695 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-13T15:28:03.705Z",
+  "total_tracks": 46,
+  "ready_route_count": 22,
+  "pending_track_count": 2,
+  "routes": [
+    {
+      "id": "baoding-yesanpo--auto-1",
+      "city": "保定",
+      "destination_label": "保定",
+      "title": "涞水野三坡百里峡景区：大门～海棠峪～十悬峡环线",
+      "themes": [
+        "峡谷",
+        "溪流",
+        "喀斯特"
+      ],
+      "total_km": 24.6,
+      "intensity": {
+        "key": "balanced",
+        "label": "适中"
+      },
+      "cover_photo": "/photos/library/ce932cf8/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "涞水野三坡百里峡景区：大门～海棠峪～十悬峡环线",
+          "distance_km": 13.2,
+          "source_url": "https://www.2bulu.com/track/t-aPyS8aRozPjp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "张家口蔚县",
+          "distance_km": 11.4,
+          "source_url": "https://www.2bulu.com/track/t-j58lsmv4f%252BDp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "chengde-qingchui",
+      "city": "承德",
+      "destination_label": "承德",
+      "title": "承德丹霞山脊线 · 城郊峰林穿越",
+      "themes": [
+        "森林",
+        "丹霞",
+        "秋色",
+        "御道"
+      ],
+      "total_km": 17.2,
+      "intensity": {
+        "key": "balanced",
+        "label": "适中"
+      },
+      "cover_photo": "/photos/chengde-qingchui/1-1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "承德丹霞山脊线 · 城郊峰林穿越",
+          "distance_km": 12.4,
+          "source_url": "https://www.2bulu.com/track/t-u7jPZJlh%252F%252BXp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "棒山沟街—磬锤峰（棒槌山）后山短线",
+          "distance_km": 4.8,
+          "source_url": "https://www.2bulu.com/track/t-24I5BfnpzXLp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "dalian-coastal",
+      "city": "大连",
+      "destination_label": "大连",
+      "title": "大连滨海路西段 · 星海城堡酒店—老虎滩海岸轨迹",
+      "themes": [
+        "海滨",
+        "栈道",
+        "城市观景"
+      ],
+      "total_km": 34.9,
+      "intensity": {
+        "key": "challenge",
+        "label": "进阶"
+      },
+      "cover_photo": "/photos/dalian-coastal/1-1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "大连滨海路西段 · 星海城堡酒店—老虎滩海岸轨迹",
+          "distance_km": 18.4,
+          "source_url": "https://www.2bulu.com/track/t-g6IIBJnxnpLp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "大连滨海路东段 · 老虎滩—海之韵海岸轨迹",
+          "distance_km": 16.5,
+          "source_url": "https://www.2bulu.com/track/t-bmKBB0QA%252Fk3p%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "dalian-coastal--auto-1",
+      "city": "大连",
+      "destination_label": "大连",
+      "title": "大连滨海路线徒步（海之韵–渔人码头）",
+      "themes": [
+        "海滨",
+        "栈道",
+        "城市观景"
+      ],
+      "total_km": 22.1,
+      "intensity": {
+        "key": "balanced",
+        "label": "适中"
+      },
+      "cover_photo": "/photos/library/c6d39c58/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "大连滨海路线徒步（海之韵–渔人码头）",
+          "distance_km": 11.2,
+          "source_url": "https://www.2bulu.com/track/t-DlmuW2yObVbp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "Day 2 已收录轨迹",
+          "distance_km": 10.9,
+          "source_url": "https://www.2bulu.com/track/t-QgXODfpYlO%252Fp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "jinan-spring-hills--auto-1",
+      "city": "济南",
+      "destination_label": "济南",
+      "title": "济南历下区",
+      "themes": [
+        "山岳",
+        "泉水",
+        "古城"
+      ],
+      "total_km": 15.3,
+      "intensity": {
+        "key": "balanced",
+        "label": "适中"
+      },
+      "cover_photo": "/photos/library/a70dc35f/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "济南历下区",
+          "distance_km": 10.3,
+          "source_url": "https://www.2bulu.com/track/t-bW2sKmlqsFfp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "济南历城区",
+          "distance_km": 5,
+          "source_url": "https://www.2bulu.com/track/t-4nco4DopfpDp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "beidaihe-boardwalk",
+      "city": "秦皇岛",
+      "destination_label": "北戴河",
+      "title": "北戴河海滨栈道 · 鸽子窝—金海湾黄昏线",
+      "themes": [
+        "海滨",
+        "栈道",
+        "日出",
+        "松林"
+      ],
+      "total_km": 15.2,
+      "intensity": {
+        "key": "balanced",
+        "label": "适中"
+      },
+      "cover_photo": "/photos/beidaihe-boardwalk/1-1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "北戴河海滨栈道 · 鸽子窝—金海湾黄昏线",
+          "distance_km": 6.4,
+          "source_url": "https://www.2bulu.com/track/t-08F6VPo57NLp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "鸽子窝鹰角亭—山东堡浴场 · 日出海岸线",
+          "distance_km": 8.8,
+          "source_url": "https://www.2bulu.com/track/t-xTkk60ouXNnp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "qingdao-coast--auto-1",
+      "city": "青岛",
+      "destination_label": "青岛",
+      "title": "青岛崂山区",
+      "themes": [
+        "海滨",
+        "山城",
+        "城市观景"
+      ],
+      "total_km": 9.6,
+      "intensity": {
+        "key": "relaxed",
+        "label": "轻松"
+      },
+      "cover_photo": "/photos/library/3770d4f5/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "青岛崂山区",
+          "distance_km": 5.1,
+          "source_url": "https://www.2bulu.com/track/t-%252BRkfYbKJo2rp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "莱州马山南线",
+          "distance_km": 4.5,
+          "source_url": "https://www.2bulu.com/track/t-ljvi7R07NeXp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "shijiazhuang-taihang--auto-2",
+      "city": "石家庄",
+      "destination_label": "石家庄",
+      "title": "石家庄元氏县",
+      "themes": [
+        "山岳",
+        "峡谷",
+        "秋色"
+      ],
+      "total_km": 9.7,
+      "intensity": {
+        "key": "relaxed",
+        "label": "轻松"
+      },
+      "cover_photo": "/photos/library/37d29e58/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "石家庄元氏县",
+          "distance_km": 5.2,
+          "source_url": "https://www.2bulu.com/track/t-A9ydjROX9izp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "石家庄鹿泉区",
+          "distance_km": 4.5,
+          "source_url": "https://www.2bulu.com/track/t-8cTwtPYZQ1Dp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "shijiazhuang-taihang--auto-1",
+      "city": "石家庄",
+      "destination_label": "石家庄",
+      "title": "石家庄赞皇县",
+      "themes": [
+        "山岳",
+        "峡谷",
+        "秋色"
+      ],
+      "total_km": 14.7,
+      "intensity": {
+        "key": "relaxed",
+        "label": "轻松"
+      },
+      "cover_photo": "/photos/library/0b3b2d16/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "石家庄赞皇县",
+          "distance_km": 10,
+          "source_url": "https://www.2bulu.com/track/t-vY%252FfGcaH3sLp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "石家庄鹿泉区",
+          "distance_km": 4.7,
+          "source_url": "https://www.2bulu.com/track/t-C8t9uRhNHfXp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "shijiazhuang-taihang--auto-3",
+      "city": "石家庄",
+      "destination_label": "石家庄",
+      "title": "石家庄赞皇县",
+      "themes": [
+        "山岳",
+        "峡谷",
+        "秋色"
+      ],
+      "total_km": 15.4,
+      "intensity": {
+        "key": "balanced",
+        "label": "适中"
+      },
+      "cover_photo": "/photos/library/85598644/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "石家庄赞皇县",
+          "distance_km": 9.5,
+          "source_url": "https://www.2bulu.com/track/t-bkpR1bdtlZrp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "石家庄赞皇县",
+          "distance_km": 5.9,
+          "source_url": "https://www.2bulu.com/track/t-bXyMexthZ%252Fnp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "shijiazhuang-taihang--auto-4",
+      "city": "石家庄",
+      "destination_label": "石家庄",
+      "title": "石家庄赞皇县",
+      "themes": [
+        "山岳",
+        "峡谷",
+        "秋色"
+      ],
+      "total_km": 11,
+      "intensity": {
+        "key": "relaxed",
+        "label": "轻松"
+      },
+      "cover_photo": "/photos/library/036aa300/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "石家庄赞皇县",
+          "distance_km": 6.3,
+          "source_url": "https://www.2bulu.com/track/t-CE%252F3dTIGUPDp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "赞皇县嶂石岩景区之圆通寺",
+          "distance_km": 4.7,
+          "source_url": "https://www.2bulu.com/track/t-30HtxZhrJVTp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "taiyuan-hills--auto-5",
+      "city": "太原",
+      "destination_label": "太原",
+      "title": "崛围山纯野路环线",
+      "themes": [
+        "山岳",
+        "古建",
+        "峡谷"
+      ],
+      "total_km": 14.4,
+      "intensity": {
+        "key": "relaxed",
+        "label": "轻松"
+      },
+      "cover_photo": "/photos/library/35c79d08/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "崛围山纯野路环线",
+          "distance_km": 8.3,
+          "source_url": "https://www.2bulu.com/track/t-i1qpaVQGnrvp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "太原崛围山-华岩洞-瘦身崖-三仙洞-天坑",
+          "distance_km": 6.1,
+          "source_url": "https://www.2bulu.com/track/t-HkIm6lR4Kfjp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "taiyuan-hills--auto-1",
+      "city": "太原",
+      "destination_label": "太原",
+      "title": "乔帮主的太原滴水岩神底沟白石崖休闲小环线(公共交通版)20251129_",
+      "themes": [
+        "山岳",
+        "古建",
+        "峡谷"
+      ],
+      "total_km": 25.8,
+      "intensity": {
+        "key": "balanced",
+        "label": "适中"
+      },
+      "cover_photo": "/photos/library/0c18eb63/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "乔帮主的太原滴水岩神底沟白石崖休闲小环线(公共交通版)20251129_",
+          "distance_km": 16,
+          "source_url": "https://www.2bulu.com/track/t-xujac5mum8fp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "太原娄烦县",
+          "distance_km": 9.8,
+          "source_url": "https://www.2bulu.com/track/t-vLrZuWCtpV7p%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "taiyuan-hills--auto-4",
+      "city": "太原",
+      "destination_label": "太原",
+      "title": "太原尖草坪区",
+      "themes": [
+        "山岳",
+        "古建",
+        "峡谷"
+      ],
+      "total_km": 18.8,
+      "intensity": {
+        "key": "balanced",
+        "label": "适中"
+      },
+      "cover_photo": "/photos/library/3e7b180d/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "太原尖草坪区",
+          "distance_km": 13.6,
+          "source_url": "https://www.2bulu.com/track/t-XlhIYfsrduLp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "太原万柏林区",
+          "distance_km": 5.2,
+          "source_url": "https://www.2bulu.com/track/t-8L%252BUmvMxkuPp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "taiyuan-hills--auto-3",
+      "city": "太原",
+      "destination_label": "太原",
+      "title": "太原晋源区",
+      "themes": [
+        "山岳",
+        "古建",
+        "峡谷"
+      ],
+      "total_km": 21.2,
+      "intensity": {
+        "key": "balanced",
+        "label": "适中"
+      },
+      "cover_photo": "/photos/library/ecebdb68/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "太原晋源区",
+          "distance_km": 15.1,
+          "source_url": "https://www.2bulu.com/track/t-ISyozOlWSnDp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "太原万柏林区",
+          "distance_km": 6.1,
+          "source_url": "https://www.2bulu.com/track/t-i%252F0Bn%252BMmyEjp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "taiyuan-hills--auto-2",
+      "city": "太原",
+      "destination_label": "太原",
+      "title": "太原万柏林区",
+      "themes": [
+        "山岳",
+        "古建",
+        "峡谷"
+      ],
+      "total_km": 22.3,
+      "intensity": {
+        "key": "balanced",
+        "label": "适中"
+      },
+      "cover_photo": "/photos/library/499e6ae7/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "太原万柏林区",
+          "distance_km": 13,
+          "source_url": "https://www.2bulu.com/track/t-QZ97zeeErGjp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "太原万柏林区",
+          "distance_km": 9.3,
+          "source_url": "https://www.2bulu.com/track/t-l5EghHHOMOjp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "taishan-climb--auto-1",
+      "city": "泰安",
+      "destination_label": "泰安",
+      "title": "泰安岱岳区",
+      "themes": [
+        "山岳",
+        "日出",
+        "人文"
+      ],
+      "total_km": 17.4,
+      "intensity": {
+        "key": "balanced",
+        "label": "适中"
+      },
+      "cover_photo": "/photos/library/0ce595e4/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "泰安岱岳区",
+          "distance_km": 9.9,
+          "source_url": "https://www.2bulu.com/track/t-ybJ2yfnB3YTp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "泰安泰山区",
+          "distance_km": 7.5,
+          "source_url": "https://www.2bulu.com/track/t-k21XPOLO4Lzp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "tangshan-coast--auto-3",
+      "city": "唐山",
+      "destination_label": "唐山",
+      "title": "蓟县神木峡谷·九华峰环线",
+      "themes": [
+        "海滨",
+        "湿地",
+        "长城"
+      ],
+      "total_km": 14.6,
+      "intensity": {
+        "key": "relaxed",
+        "label": "轻松"
+      },
+      "cover_photo": "/photos/library/50dc3776/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "蓟县神木峡谷·九华峰环线",
+          "distance_km": 8.7,
+          "source_url": "https://www.2bulu.com/track/t-DsPwinPPCwrp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "唐山乐亭县",
+          "distance_km": 5.9,
+          "source_url": "https://www.2bulu.com/track/t-5pwV9EloQxfp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "tangshan-coast--auto-2",
+      "city": "唐山",
+      "destination_label": "唐山",
+      "title": "唐山开平区",
+      "themes": [
+        "海滨",
+        "湿地",
+        "长城"
+      ],
+      "total_km": 6.2,
+      "intensity": {
+        "key": "relaxed",
+        "label": "轻松"
+      },
+      "cover_photo": "/photos/library/a1c420f8/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "唐山开平区",
+          "distance_km": 3.1,
+          "source_url": "https://www.2bulu.com/track/t-pPzzCryD97vp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "Day 2 已收录轨迹",
+          "distance_km": 3.1,
+          "source_url": "https://www.2bulu.com/track/t-QW3ZbL9gjjLp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "tangshan-coast--auto-1",
+      "city": "唐山",
+      "destination_label": "唐山",
+      "title": "唐山迁安市",
+      "themes": [
+        "海滨",
+        "湿地",
+        "长城"
+      ],
+      "total_km": 14.4,
+      "intensity": {
+        "key": "relaxed",
+        "label": "轻松"
+      },
+      "cover_photo": "/photos/library/5adf4316/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "唐山迁安市",
+          "distance_km": 7.8,
+          "source_url": "https://www.2bulu.com/track/t-3bch%252Bs5ASSHp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "天津城区蓟州区",
+          "distance_km": 6.6,
+          "source_url": "https://www.2bulu.com/track/t-AJz%252F1JNkp2Xp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "zhangjiakou-greatwall--auto-1",
+      "city": "张家口",
+      "destination_label": "张家口",
+      "title": "后花石柱林 大囫囵长城 鸡冠山 草原天路西线",
+      "themes": [
+        "草原",
+        "长城",
+        "山林",
+        "秋色"
+      ],
+      "total_km": 45.4,
+      "intensity": {
+        "key": "challenge",
+        "label": "进阶"
+      },
+      "cover_photo": "/photos/library/178680ce/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "后花石柱林 大囫囵长城 鸡冠山 草原天路西线",
+          "distance_km": 26.2,
+          "source_url": "https://www.2bulu.com/track/t-1OZyFTCk47bp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "张家口崇礼区",
+          "distance_km": 19.2,
+          "source_url": "https://www.2bulu.com/track/t-WKxE60ekbcfp%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    },
+    {
+      "id": "zhangjiakou-greatwall--auto-2",
+      "city": "张家口",
+      "destination_label": "张家口",
+      "title": "盘常营～獾子山～草原天路～虞台岭～鸡冠山～李太山～黑风口",
+      "themes": [
+        "草原",
+        "长城",
+        "山林",
+        "秋色"
+      ],
+      "total_km": 55.5,
+      "intensity": {
+        "key": "challenge",
+        "label": "进阶"
+      },
+      "cover_photo": "/photos/library/ad72c30a/1.jpg",
+      "days": [
+        {
+          "day": 1,
+          "name": "盘常营～獾子山～草原天路～虞台岭～鸡冠山～李太山～黑风口",
+          "distance_km": 30.5,
+          "source_url": "https://www.2bulu.com/track/t-HJJeuW0R2bXp%252FR2KBg5Tzw%253D%253D.htm"
+        },
+        {
+          "day": 2,
+          "name": "张北石柱林—后花石柱林—野狐岭玻璃观景台—鸡冠山—李太山—黑风口—苏蒙烈士陵园",
+          "distance_km": 25,
+          "source_url": "https://www.2bulu.com/track/t-w2x%252BoTHlG47p%252FR2KBg5Tzw%253D%253D.htm"
+        }
+      ]
+    }
+  ]
+}

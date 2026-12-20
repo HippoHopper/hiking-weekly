@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "prebuild": "node scripts/build-route-library.mjs",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
@@ -18,6 +19,7 @@
     "rotate:write": "node scripts/fetch-routes.js --rotate --write",
     "guides:sync": "node scripts/sync-guides.mjs",
     "guides:check": "node scripts/sync-guides.mjs --offline",
+    "library:build": "node scripts/build-route-library.mjs",
     "discover": "node scripts/fetch-routes.js --discover",
     "test": "node --test scripts/lib/rotation.test.mjs"
   },
