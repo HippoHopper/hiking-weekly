@@ -1,9 +1,8 @@
 name: weekly-pipeline
 
-# 每周一 UTC 12:00（北京时间周一 20:00）发布下周周末的三条轮换路线并部署；也支持网页手动触发
+# 自动轮换与部署已暂停；如需恢复，加回 schedule: cron "0 12 * * 1"。
+# 保留 workflow_dispatch，仅支持在 Actions 页面手动运行。
 on:
-  schedule:
-    - cron: "0 12 * * 1"
   workflow_dispatch:
 
 permissions:
